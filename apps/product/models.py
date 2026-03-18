@@ -42,7 +42,7 @@ class Product(models.Model):
     Category = models.ForeignKey(Category,on_delete=models.CASCADE,related_name="Product_type")
     creadit_ad = models.DateTimeField(auto_now_add=True,verbose_name='дата создания')
     Types_Product = models.ForeignKey(Types,on_delete=models.CASCADE,related_name="Product_type")
-    prici = models.CharField(max_length=30)
+    price = models.CharField(max_length=30)
     uuid = models.UUIDField(default=uuid.uuid4,editable=False,unique=True)
     creadet_ad = models.DateTimeField(auto_now_add=True)
     in_activ = models.BooleanField(default=False, )
